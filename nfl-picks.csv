@@ -40,3 +40,4 @@ logged,season,week,game_id,away,home,type,side,line_at_pick,model_prob,edge,stat
 2026-12-01,2026,13,2026_13_GB_NO,GB,NO,spread,NO,-7.0,0.517,-0.007,open,,,,strong lean
 2026-12-01,2026,13,2026_13_JAX_CHI,JAX,CHI,spread,JAX,4.0,0.53,0.006,open,,,,strong lean
 2026-12-01,2026,13,2026_13_BUF_NE,BUF,NE,spread,NE,-10.5,0.527,0.003,open,,,,strong lean
+2026-12-02,2026,13,2026_13_DET_ATL,DET,ATL,total,under,54.0,0.543,0.019,open,,,,edge
