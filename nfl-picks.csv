@@ -42,5 +42,5 @@ logged,season,week,game_id,away,home,type,side,line_at_pick,model_prob,edge,stat
 2026-12-01,2026,13,2026_13_BUF_NE,BUF,NE,spread,NE,-10.5,0.527,0.003,graded,W,-8.5,2.0,strong lean
 2026-12-02,2026,13,2026_13_DET_ATL,DET,ATL,total,under,54.0,0.543,0.019,graded,W,54.5,-0.5,edge
 2026-12-03,2026,13,2026_13_MIA_DEN,MIA,DEN,spread,MIA,17.0,0.533,0.009,graded,L,16.5,0.5,strong lean
-2026-12-05,2026,13,2026_13_HOU_PIT,HOU,PIT,spread,PIT,-2.5,0.51,-0.014,open,,,,strong lean
-2026-12-06,2026,13,2026_13_HOU_PIT,HOU,PIT,total,over,36.5,0.534,0.01,open,,,,edge
+2026-12-05,2026,13,2026_13_HOU_PIT,HOU,PIT,spread,PIT,-2.5,0.51,-0.014,graded,W,-2.5,0.0,strong lean
+2026-12-06,2026,13,2026_13_HOU_PIT,HOU,PIT,total,over,36.5,0.534,0.01,graded,L,36.5,0.0,edge
