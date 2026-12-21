@@ -52,7 +52,7 @@ logged,season,week,game_id,away,home,type,side,line_at_pick,model_prob,edge,stat
 2026-12-13,2026,14,2026_14_PIT_JAX,PIT,JAX,total,over,37.0,0.535,0.011,graded,L,37.5,0.5,edge
 2026-12-15,2026,15,2026_15_CHI_BUF,CHI,BUF,total,under,56.5,0.553,0.029,graded,L,56.5,0.0,edge
 2026-12-15,2026,15,2026_15_DEN_LV,DEN,LV,spread,DEN,-6.5,0.531,0.007,graded,L,-6.5,0.0,strong lean
-2026-12-15,2026,15,2026_15_DET_MIN,DET,MIN,spread,DET,4.0,0.533,0.009,open,,,,strong lean
+2026-12-15,2026,15,2026_15_DET_MIN,DET,MIN,spread,DET,4.0,0.533,0.009,graded,W,3.5,0.5,strong lean
 2026-12-15,2026,15,2026_15_NE_KC,NE,KC,spread,NE,10.5,0.529,0.005,open,,,,strong lean
 2026-12-15,2026,15,2026_15_JAX_HOU,JAX,HOU,spread,JAX,3.0,0.532,0.008,graded,W,3.5,-0.5,strong lean
 2026-12-20,2026,15,2026_15_CIN_CAR,CIN,CAR,total,under,57.0,0.537,0.014,graded,L,56.5,0.5,edge
