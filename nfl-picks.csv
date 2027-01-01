@@ -64,3 +64,4 @@ logged,season,week,game_id,away,home,type,side,line_at_pick,model_prob,edge,stat
 2026-12-28,2026,17,2026_17_MIN_NYJ,MIN,NYJ,spread,NYJ,-4.5,0.513,-0.01,open,,,,strong lean
 2026-12-28,2026,17,2026_17_LV_ARI,LV,ARI,spread,ARI,-5.5,0.512,-0.012,open,,,,strong lean
 2026-12-28,2026,17,2026_17_DET_CHI,DET,CHI,spread,DET,4.5,0.529,0.005,open,,,,strong lean
+2026-12-31,2026,17,2026_17_IND_CLE,IND,CLE,spread,IND,6.5,0.529,0.005,open,,,,strong lean
